@@ -30,6 +30,15 @@ the generator refuses to write. Prose above the first `##` (this preamble) is ig
 
 ## Unreleased
 
+## 0.15.0 — 2026-12-22
+
+- New: Arcula now uses a new App ID, so it installs as a separate app. Back up your data in the old version, then uninstall it.
+- Fixed: On Home, Net Worth and Transactions, the header no longer stays half-shrunk when the content gets shorter.
+- Fixed: On Transactions, the header no longer stays half-shrunk after you close a day's income and expenses.
+- Fixed: Closing a reminder on Home no longer makes the header jump.
+- Fixed: "Last backup" in Data sync & backup now stays up to date while the screen is open.
+- Fixed: When you sign in to your cloud account again, Arcula no longer backs up before it knows which account you chose.
+
 ## 0.14.0 — 2026-12-16
 
 - New: Home shows your month first, with reminders below it.
