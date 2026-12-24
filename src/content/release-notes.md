@@ -30,6 +30,14 @@ the generator refuses to write. Prose above the first `##` (this preamble) is ig
 
 ## Unreleased
 
+## 0.15.1 — 2026-12-24
+
+- Fixed: Editing a transaction now opens with what you last saved, so a new change doesn't undo an earlier one.
+- Fixed: Split with people and Set currency on a transaction also open with what you last saved.
+- Fixed: Editing a category or payment method now opens with what you last saved.
+- Fixed: Update balance now opens with your latest balance.
+- Fixed: Edit transaction now opens more reliably when you tap it again right after closing it.
+
 ## 0.15.0 — 2026-12-22
 
 - New: Arcula now uses a new App ID, so it installs as a separate app. Back up your data in the old version, then uninstall it.
